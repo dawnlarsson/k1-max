@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <title>Hot 80C 300x300mm 6x6 Strain-Gauge Bed Mesh</title>
+  <rect width="760" height="460" rx="10" fill="#0d1117"/>
+  <text x="54" y="30" fill="#e6edf3" font-size="15" font-weight="700">Hot 80 C Bed Mesh (6x6 Load-Cell Probe, Mean-Centered mm)</text>
+  <text x="54" y="49" fill="#9ca3af" font-size="10.5">Rigid plane tilt: 0.023 mm across 300 mm (flat) | Bowl warp: 0.521 mm | Probe sigma: 23.0 um</text>
+  <text x="80" y="105.0" fill="#8b949e" font-size="11" text-anchor="end">Y=295</text>
+  <rect x="90" y="74" width="52" height="52" rx="4" fill="#94461b" stroke="#262c36"/>
+  <text x="116.0" y="104.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.23</text>
+  <rect x="144" y="74" width="52" height="52" rx="4" fill="#534d31" stroke="#262c36"/>
+  <text x="170.0" y="104.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.12</text>
+  <rect x="198" y="74" width="52" height="52" rx="4" fill="#5c4c2e" stroke="#262c36"/>
+  <text x="224.0" y="104.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.13</text>
+  <rect x="252" y="74" width="52" height="52" rx="4" fill="#644b2b" stroke="#262c36"/>
+  <text x="278.0" y="104.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.15</text>
+  <rect x="306" y="74" width="52" height="52" rx="4" fill="#95461b" stroke="#262c36"/>
+  <text x="332.0" y="104.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.24</text>
+  <rect x="360" y="74" width="52" height="52" rx="4" fill="#c2410c" stroke="#262c36"/>
+  <text x="386.0" y="104.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.39</text>
+  <text x="80" y="159.0" fill="#8b949e" font-size="11" text-anchor="end">Y=237</text>
+  <rect x="90" y="128" width="52" height="52" rx="4" fill="#3d5038" stroke="#262c36"/>
+  <text x="116.0" y="158.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.07</text>
+  <rect x="144" y="128" width="52" height="52" rx="4" fill="#175369" stroke="#262c36"/>
+  <text x="170.0" y="158.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.08</text>
+  <rect x="198" y="128" width="52" height="52" rx="4" fill="#18527b" stroke="#262c36"/>
+  <text x="224.0" y="158.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.12</text>
+  <rect x="252" y="128" width="52" height="52" rx="4" fill="#195189" stroke="#262c36"/>
+  <text x="278.0" y="158.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.15</text>
+  <rect x="306" y="128" width="52" height="52" rx="4" fill="#165455" stroke="#262c36"/>
+  <text x="332.0" y="158.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.03</text>
+  <rect x="360" y="128" width="52" height="52" rx="4" fill="#604c2c" stroke="#262c36"/>
+  <text x="386.0" y="158.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.14</text>
+  <text x="80" y="213.0" fill="#8b949e" font-size="11" text-anchor="end">Y=179</text>
+  <rect x="90" y="182" width="52" height="52" rx="4" fill="#17535d" stroke="#262c36"/>
+  <text x="116.0" y="212.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.05</text>
+  <rect x="144" y="182" width="52" height="52" rx="4" fill="#195193" stroke="#262c36"/>
+  <text x="170.0" y="212.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.17</text>
+  <rect x="198" y="182" width="52" height="52" rx="4" fill="#1a50a6" stroke="#262c36"/>
+  <text x="224.0" y="212.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.21</text>
+  <rect x="252" y="182" width="52" height="52" rx="4" fill="#1b4fae" stroke="#262c36"/>
+  <text x="278.0" y="212.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.23</text>
+  <rect x="306" y="182" width="52" height="52" rx="4" fill="#185281" stroke="#262c36"/>
+  <text x="332.0" y="212.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.13</text>
+  <rect x="360" y="182" width="52" height="52" rx="4" fill="#32513c" stroke="#262c36"/>
+  <text x="386.0" y="212.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.05</text>
+  <text x="80" y="267.0" fill="#8b949e" font-size="11" text-anchor="end">Y=121</text>
+  <rect x="90" y="236" width="52" height="52" rx="4" fill="#245341" stroke="#262c36"/>
+  <text x="116.0" y="266.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.03</text>
+  <rect x="144" y="236" width="52" height="52" rx="4" fill="#18527d" stroke="#262c36"/>
+  <text x="170.0" y="266.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.12</text>
+  <rect x="198" y="236" width="52" height="52" rx="4" fill="#1a50ac" stroke="#262c36"/>
+  <text x="224.0" y="266.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.22</text>
+  <rect x="252" y="236" width="52" height="52" rx="4" fill="#1a509b" stroke="#262c36"/>
+  <text x="278.0" y="266.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.19</text>
+  <rect x="306" y="236" width="52" height="52" rx="4" fill="#195188" stroke="#262c36"/>
+  <text x="332.0" y="266.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.15</text>
+  <rect x="360" y="236" width="52" height="52" rx="4" fill="#37513a" stroke="#262c36"/>
+  <text x="386.0" y="266.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.06</text>
+  <text x="80" y="321.0" fill="#8b949e" font-size="11" text-anchor="end">Y=63</text>
+  <rect x="90" y="290" width="52" height="52" rx="4" fill="#2b523e" stroke="#262c36"/>
+  <text x="116.0" y="320.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.04</text>
+  <rect x="144" y="290" width="52" height="52" rx="4" fill="#185279" stroke="#262c36"/>
+  <text x="170.0" y="320.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.11</text>
+  <rect x="198" y="290" width="52" height="52" rx="4" fill="#1a50a1" stroke="#262c36"/>
+  <text x="224.0" y="320.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.20</text>
+  <rect x="252" y="290" width="52" height="52" rx="4" fill="#195190" stroke="#262c36"/>
+  <text x="278.0" y="320.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.16</text>
+  <rect x="306" y="290" width="52" height="52" rx="4" fill="#18527f" stroke="#262c36"/>
+  <text x="332.0" y="320.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">-0.13</text>
+  <rect x="360" y="290" width="52" height="52" rx="4" fill="#37513a" stroke="#262c36"/>
+  <text x="386.0" y="320.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.06</text>
+  <text x="80" y="375.0" fill="#8b949e" font-size="11" text-anchor="end">Y=5</text>
+  <rect x="90" y="344" width="52" height="52" rx="4" fill="#b34210" stroke="#262c36"/>
+  <text x="116.0" y="374.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.29</text>
+  <rect x="144" y="344" width="52" height="52" rx="4" fill="#634b2b" stroke="#262c36"/>
+  <text x="170.0" y="374.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.14</text>
+  <rect x="198" y="344" width="52" height="52" rx="4" fill="#2d523e" stroke="#262c36"/>
+  <text x="224.0" y="374.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.04</text>
+  <rect x="252" y="344" width="52" height="52" rx="4" fill="#195444" stroke="#262c36"/>
+  <text x="278.0" y="374.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.01</text>
+  <rect x="306" y="344" width="52" height="52" rx="4" fill="#37513a" stroke="#262c36"/>
+  <text x="332.0" y="374.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.06</text>
+  <rect x="360" y="344" width="52" height="52" rx="4" fill="#7a4924" stroke="#262c36"/>
+  <text x="386.0" y="374.0" fill="#e6edf3" font-size="11" text-anchor="middle" font-weight="600">+0.19</text>
+  <text x="116.0" y="416" fill="#8b949e" font-size="11" text-anchor="middle">X=5</text>
+  <text x="170.0" y="416" fill="#8b949e" font-size="11" text-anchor="middle">X=63</text>
+  <text x="224.0" y="416" fill="#8b949e" font-size="11" text-anchor="middle">X=121</text>
+  <text x="278.0" y="416" fill="#8b949e" font-size="11" text-anchor="middle">X=179</text>
+  <text x="332.0" y="416" fill="#8b949e" font-size="11" text-anchor="middle">X=237</text>
+  <text x="386.0" y="416" fill="#8b949e" font-size="11" text-anchor="middle">X=295</text>
+  <rect x="448" y="74" width="275" height="230" rx="6" fill="#161b22" stroke="#262c36"/>
+  <text x="462" y="100" fill="#38bdf8" font-size="11" font-weight="700">Bed Temperature:</text>
+  <text x="462" y="114" fill="#e6edf3" font-size="10.5">80.0 C (+/-0.10 C @ 7% PWM)</text>
+  <text x="462" y="130" fill="#38bdf8" font-size="11" font-weight="700">Total Z Range:</text>
+  <text x="462" y="144" fill="#e6edf3" font-size="10.5">0.623 mm (was 0.774 cold)</text>
+  <text x="462" y="160" fill="#38bdf8" font-size="11" font-weight="700">Rigid Plane Tilt:</text>
+  <text x="462" y="174" fill="#e6edf3" font-size="10.5">0.023 mm (no Z skip needed)</text>
+  <text x="462" y="190" fill="#38bdf8" font-size="11" font-weight="700">Thermal Bowl:</text>
+  <text x="462" y="204" fill="#e6edf3" font-size="10.5">Low center (-0.23), high edges</text>
+  <text x="462" y="220" fill="#38bdf8" font-size="11" font-weight="700">10-Tap Repeat.:</text>
+  <text x="462" y="234" fill="#e6edf3" font-size="10.5">sigma = 23.0 um (range 77.2 um)</text>
+  <text x="462" y="250" fill="#38bdf8" font-size="11" font-weight="700">Compensation:</text>
+  <text x="462" y="264" fill="#e6edf3" font-size="10.5">KAMP Adaptive + Bicubic (3,3 pps)</text>
+  <text x="462" y="280" fill="#38bdf8" font-size="11" font-weight="700">PETG Plate Prep:</text>
+  <text x="462" y="294" fill="#e6edf3" font-size="10.5">Bare soap-washed PEI (+0.03 Z)</text>
+</svg>

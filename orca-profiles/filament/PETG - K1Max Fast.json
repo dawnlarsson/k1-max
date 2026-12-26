@@ -1,0 +1,110 @@
+{
+	"additional_cooling_fan_speed": [
+		"0"
+	],
+	"close_fan_the_first_x_layers": [
+		"3"
+	],
+	"compatible_printers": [
+		"Creality K1 Max (0.4 nozzle)",
+		"Creality K1 Max (0.4 nozzle) - Copy",
+		"Creality K1 (0.4 nozzle)"
+	],
+	"enable_pressure_advance": [
+		"1"
+	],
+	"fan_max_speed": [
+		"30"
+	],
+	"fan_min_speed": [
+		"10"
+	],
+	"filament_deretraction_speed": [
+		"40"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_flow_ratio": [
+		"1.0"
+	],
+	"filament_max_volumetric_speed": [
+		"16.5"
+	],
+	"filament_retract_before_wipe": [
+		"100%"
+	],
+	"filament_retract_when_changing_layer": [
+		"1"
+	],
+	"filament_retraction_length": [
+		"0.8"
+	],
+	"filament_retraction_speed": [
+		"45"
+	],
+	"filament_settings_id": [
+		"PETG - K1Max Fast"
+	],
+	"filament_end_gcode": [
+		"SET_GCODE_OFFSET Z=0"
+	],
+	"filament_start_gcode": [
+		"SET_GCODE_OFFSET Z=0.03"
+	],
+	"filament_wipe": [
+		"1"
+	],
+	"filament_wipe_distance": [
+		"2.5"
+	],
+	"filament_z_hop": [
+		"0.4"
+	],
+	"filament_z_hop_types": [
+		"Slope Lift"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"80"
+	],
+	"hot_plate_temp_initial_layer": [
+		"85"
+	],
+	"inherits": "Creality Generic PETG",
+	"name": "PETG - K1Max Fast",
+	"nozzle_temperature": [
+		"240"
+	],
+	"nozzle_temperature_initial_layer": [
+		"243"
+	],
+	"nozzle_temperature_range_high": [
+		"245"
+	],
+	"nozzle_temperature_range_low": [
+		"220"
+	],
+	"overhang_fan_speed": [
+		"40"
+	],
+	"pressure_advance": [
+		"0.04"
+	],
+	"slow_down_for_layer_cooling": [
+		"1"
+	],
+	"slow_down_layer_time": [
+		"6"
+	],
+	"slow_down_min_speed": [
+		"25"
+	],
+	"textured_plate_temp": [
+		"80"
+	],
+	"textured_plate_temp_initial_layer": [
+		"85"
+	],
+	"version": "2.3.2.60"
+}

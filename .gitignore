@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+.lime/
+node_modules/
+adxl_csv/
+bench_raw.json

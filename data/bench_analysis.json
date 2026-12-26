@@ -1,0 +1,2712 @@
+{
+  "timestamp": "2026-12-26T12:34:25+0100",
+  "suite1_fans_noise": [
+    {
+      "case": "base_all_off",
+      "fan0_pin": 0.0,
+      "fan2_pin": 0.0,
+      "fan0_rpm": 0,
+      "fan1_rpm": 0,
+      "fan2_rpm": 0,
+      "rms_xy_mg": 32.74,
+      "rms_total_mg": 37.65,
+      "dom_freq_hz": 157.8,
+      "dom_amp_mg": 2.88,
+      "top_peaks": [
+        [
+          157.8,
+          2.88
+        ],
+        [
+          140.5,
+          2.87
+        ],
+        [
+          208.6,
+          2.58
+        ]
+      ]
+    },
+    {
+      "case": "fan0_15pct_S38",
+      "fan0_pin": 0.23244905805459437,
+      "fan2_pin": 0.0,
+      "fan0_rpm": 0,
+      "fan1_rpm": 0,
+      "fan2_rpm": 0,
+      "rms_xy_mg": 39.32,
+      "rms_total_mg": 45.3,
+      "dom_freq_hz": 288.9,
+      "dom_amp_mg": 3.85,
+      "top_peaks": [
+        [
+          288.9,
+          3.85
+        ],
+        [
+          325.2,
+          3.23
+        ],
+        [
+          580.4,
+          3.0
+        ]
+      ]
+    },
+    {
+      "case": "fan0_25pct_S64",
+      "fan0_pin": 0.3244136870434448,
+      "fan2_pin": 0.0,
+      "fan0_rpm": 0,
+      "fan1_rpm": 0,
+      "fan2_rpm": 0,
+      "rms_xy_mg": 53.38,
+      "rms_total_mg": 60.19,
+      "dom_freq_hz": 543.2,
+      "dom_amp_mg": 4.51,
+      "top_peaks": [
+        [
+          543.2,
+          4.51
+        ],
+        [
+          82.0,
+          4.5
+        ],
+        [
+          131.3,
+          3.87
+        ]
+      ]
+    },
+    {
+      "case": "fan0_50pct_S128",
+      "fan0_pin": 0.5507881584006151,
+      "fan2_pin": 0.0,
+      "fan0_rpm": 0,
+      "fan1_rpm": 0,
+      "fan2_rpm": 0,
+      "rms_xy_mg": 230.36,
+      "rms_total_mg": 237.7,
+      "dom_freq_hz": 135.1,
+      "dom_amp_mg": 26.33,
+      "top_peaks": [
+        [
+          135.1,
+          26.33
+        ],
+        [
+          534.2,
+          18.46
+        ],
+        [
+          401.7,
+          12.75
+        ]
+      ]
+    },
+    {
+      "case": "fan0_75pct_S191",
+      "fan0_pin": 0.7736255286428297,
+      "fan2_pin": 0.0,
+      "fan0_rpm": 0,
+      "fan1_rpm": 1263,
+      "fan2_rpm": 0,
+      "rms_xy_mg": 161.76,
+      "rms_total_mg": 217.95,
+      "dom_freq_hz": 175.2,
+      "dom_amp_mg": 38.42,
+      "top_peaks": [
+        [
+          175.2,
+          38.42
+        ],
+        [
+          572.5,
+          4.33
+        ],
+        [
+          524.0,
+          4.19
+        ]
+      ]
+    },
+    {
+      "case": "fan0_100pct_S255",
+      "fan0_pin": 1.0,
+      "fan2_pin": 0.0,
+      "fan0_rpm": 0,
+      "fan1_rpm": 4800,
+      "fan2_rpm": 0,
+      "rms_xy_mg": 608.03,
+      "rms_total_mg": 629.28,
+      "dom_freq_hz": 208.4,
+      "dom_amp_mg": 92.75,
+      "top_peaks": [
+        [
+          208.4,
+          92.75
+        ],
+        [
+          193.4,
+          4.83
+        ],
+        [
+          569.8,
+          4.81
+        ]
+      ]
+    },
+    {
+      "case": "fan2_50pct_S128",
+      "fan0_pin": 0.0,
+      "fan2_pin": 0.8535178777393311,
+      "fan0_rpm": 0,
+      "fan1_rpm": 4800,
+      "fan2_rpm": 0,
+      "rms_xy_mg": 59.61,
+      "rms_total_mg": 71.26,
+      "dom_freq_hz": 62.5,
+      "dom_amp_mg": 56.61,
+      "top_peaks": [
+        [
+          62.5,
+          56.61
+        ],
+        [
+          186.6,
+          4.91
+        ],
+        [
+          497.4,
+          4.85
+        ]
+      ]
+    },
+    {
+      "case": "fan2_100pct_S255",
+      "fan0_pin": 0.0,
+      "fan2_pin": 1.0,
+      "fan0_rpm": 0,
+      "fan1_rpm": 3692,
+      "fan2_rpm": 0,
+      "rms_xy_mg": 85.57,
+      "rms_total_mg": 101.17,
+      "dom_freq_hz": 63.8,
+      "dom_amp_mg": 51.76,
+      "top_peaks": [
+        [
+          63.8,
+          51.76
+        ],
+        [
+          255.1,
+          4.86
+        ],
+        [
+          510.2,
+          4.68
+        ]
+      ]
+    }
+  ],
+  "suite2_vfa_sweep": {
+    "by_axis": {
+      "X": [
+        {
+          "speed_mm_s": 20,
+          "gt2_tooth_hz": 10.0,
+          "cruise_samples": 1563,
+          "rms_xy_mg": 117.43,
+          "rms_total_mg": 140.62,
+          "dom_freq_hz": 56.1,
+          "dom_amp_mg": 47.98,
+          "top_peaks": [
+            [
+              56.1,
+              47.98
+            ],
+            [
+              220.4,
+              42.94
+            ],
+            [
+              262.5,
+              22.07
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 30,
+          "gt2_tooth_hz": 15.0,
+          "cruise_samples": 4770,
+          "rms_xy_mg": 106.0,
+          "rms_total_mg": 113.06,
+          "dom_freq_hz": 41.5,
+          "dom_amp_mg": 69.6,
+          "top_peaks": [
+            [
+              41.5,
+              69.6
+            ],
+            [
+              249.6,
+              54.77
+            ],
+            [
+              228.5,
+              22.63
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 40,
+          "gt2_tooth_hz": 20.0,
+          "cruise_samples": 1563,
+          "rms_xy_mg": 135.82,
+          "rms_total_mg": 141.25,
+          "dom_freq_hz": 110.5,
+          "dom_amp_mg": 99.93,
+          "top_peaks": [
+            [
+              110.5,
+              99.93
+            ],
+            [
+              56.2,
+              85.69
+            ],
+            [
+              220.9,
+              33.83
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 45,
+          "gt2_tooth_hz": 22.5,
+          "cruise_samples": 3056,
+          "rms_xy_mg": 117.6,
+          "rms_total_mg": 124.52,
+          "dom_freq_hz": 62.6,
+          "dom_amp_mg": 79.66,
+          "top_peaks": [
+            [
+              62.6,
+              79.66
+            ],
+            [
+              124.3,
+              66.05
+            ],
+            [
+              249.6,
+              37.89
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 50,
+          "gt2_tooth_hz": 25.0,
+          "cruise_samples": 2719,
+          "rms_xy_mg": 107.73,
+          "rms_total_mg": 116.6,
+          "dom_freq_hz": 138.8,
+          "dom_amp_mg": 59.63,
+          "top_peaks": [
+            [
+              138.8,
+              59.63
+            ],
+            [
+              69.4,
+              44.55
+            ],
+            [
+              104.1,
+              33.79
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 55,
+          "gt2_tooth_hz": 27.5,
+          "cruise_samples": 2429,
+          "rms_xy_mg": 118.31,
+          "rms_total_mg": 124.99,
+          "dom_freq_hz": 152.0,
+          "dom_amp_mg": 34.58,
+          "top_peaks": [
+            [
+              152.0,
+              34.58
+            ],
+            [
+              114.7,
+              31.68
+            ],
+            [
+              42.5,
+              25.63
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 60,
+          "gt2_tooth_hz": 30.0,
+          "cruise_samples": 2193,
+          "rms_xy_mg": 159.29,
+          "rms_total_mg": 179.39,
+          "dom_freq_hz": 166.4,
+          "dom_amp_mg": 102.37,
+          "top_peaks": [
+            [
+              166.4,
+              102.37
+            ],
+            [
+              332.7,
+              44.65
+            ],
+            [
+              41.6,
+              43.4
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 65,
+          "gt2_tooth_hz": 32.5,
+          "cruise_samples": 1985,
+          "rms_xy_mg": 224.42,
+          "rms_total_mg": 242.52,
+          "dom_freq_hz": 179.5,
+          "dom_amp_mg": 134.6,
+          "top_peaks": [
+            [
+              179.5,
+              134.6
+            ],
+            [
+              135.4,
+              29.09
+            ],
+            [
+              44.1,
+              28.85
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 70,
+          "gt2_tooth_hz": 35.0,
+          "cruise_samples": 1936,
+          "rms_xy_mg": 250.66,
+          "rms_total_mg": 257.43,
+          "dom_freq_hz": 192.1,
+          "dom_amp_mg": 184.26,
+          "top_peaks": [
+            [
+              192.1,
+              184.26
+            ],
+            [
+              96.9,
+              77.72
+            ],
+            [
+              240.5,
+              40.98
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 75,
+          "gt2_tooth_hz": 37.5,
+          "cruise_samples": 1980,
+          "rms_xy_mg": 463.33,
+          "rms_total_mg": 470.71,
+          "dom_freq_hz": 208.1,
+          "dom_amp_mg": 370.89,
+          "top_peaks": [
+            [
+              208.1,
+              370.89
+            ],
+            [
+              104.8,
+              168.92
+            ],
+            [
+              155.6,
+              88.6
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 80,
+          "gt2_tooth_hz": 40.0,
+          "cruise_samples": 1965,
+          "rms_xy_mg": 391.44,
+          "rms_total_mg": 396.1,
+          "dom_freq_hz": 222.4,
+          "dom_amp_mg": 359.54,
+          "top_peaks": [
+            [
+              222.4,
+              359.54
+            ],
+            [
+              110.4,
+              169.16
+            ],
+            [
+              166.4,
+              80.05
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 85,
+          "gt2_tooth_hz": 42.5,
+          "cruise_samples": 1982,
+          "rms_xy_mg": 404.81,
+          "rms_total_mg": 411.76,
+          "dom_freq_hz": 236.4,
+          "dom_amp_mg": 459.7,
+          "top_peaks": [
+            [
+              236.4,
+              459.7
+            ],
+            [
+              117.4,
+              122.86
+            ],
+            [
+              177.7,
+              62.13
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 90,
+          "gt2_tooth_hz": 45.0,
+          "cruise_samples": 1934,
+          "rms_xy_mg": 528.02,
+          "rms_total_mg": 535.06,
+          "dom_freq_hz": 249.6,
+          "dom_amp_mg": 662.97,
+          "top_peaks": [
+            [
+              249.6,
+              662.97
+            ],
+            [
+              124.8,
+              149.38
+            ],
+            [
+              186.4,
+              58.93
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 95,
+          "gt2_tooth_hz": 47.5,
+          "cruise_samples": 1964,
+          "rms_xy_mg": 393.37,
+          "rms_total_mg": 405.14,
+          "dom_freq_hz": 264.1,
+          "dom_amp_mg": 404.72,
+          "top_peaks": [
+            [
+              264.1,
+              404.72
+            ],
+            [
+              131.3,
+              144.09
+            ],
+            [
+              198.5,
+              67.53
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 100,
+          "gt2_tooth_hz": 50.0,
+          "cruise_samples": 1983,
+          "rms_xy_mg": 300.05,
+          "rms_total_mg": 311.5,
+          "dom_freq_hz": 277.4,
+          "dom_amp_mg": 209.98,
+          "top_peaks": [
+            [
+              277.4,
+              209.98
+            ],
+            [
+              139.5,
+              114.2
+            ],
+            [
+              347.2,
+              45.27
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 105,
+          "gt2_tooth_hz": 52.5,
+          "cruise_samples": 1958,
+          "rms_xy_mg": 228.68,
+          "rms_total_mg": 239.58,
+          "dom_freq_hz": 291.3,
+          "dom_amp_mg": 128.82,
+          "top_peaks": [
+            [
+              291.3,
+              128.82
+            ],
+            [
+              145.7,
+              114.0
+            ],
+            [
+              217.7,
+              58.38
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 110,
+          "gt2_tooth_hz": 55.0,
+          "cruise_samples": 1954,
+          "rms_xy_mg": 196.49,
+          "rms_total_mg": 204.47,
+          "dom_freq_hz": 152.4,
+          "dom_amp_mg": 109.78,
+          "top_peaks": [
+            [
+              152.4,
+              109.78
+            ],
+            [
+              227.8,
+              93.57
+            ],
+            [
+              304.8,
+              83.49
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 120,
+          "gt2_tooth_hz": 60.0,
+          "cruise_samples": 1983,
+          "rms_xy_mg": 257.89,
+          "rms_total_mg": 264.28,
+          "dom_freq_hz": 250.5,
+          "dom_amp_mg": 157.46,
+          "top_peaks": [
+            [
+              250.5,
+              157.46
+            ],
+            [
+              166.5,
+              145.45
+            ],
+            [
+              332.9,
+              68.13
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 130,
+          "gt2_tooth_hz": 65.0,
+          "cruise_samples": 1950,
+          "rms_xy_mg": 233.82,
+          "rms_total_mg": 243.78,
+          "dom_freq_hz": 179.5,
+          "dom_amp_mg": 192.53,
+          "top_peaks": [
+            [
+              179.5,
+              192.53
+            ],
+            [
+              269.3,
+              34.23
+            ],
+            [
+              101.0,
+              29.87
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 140,
+          "gt2_tooth_hz": 70.0,
+          "cruise_samples": 1959,
+          "rms_xy_mg": 244.08,
+          "rms_total_mg": 253.84,
+          "dom_freq_hz": 193.6,
+          "dom_amp_mg": 195.96,
+          "top_peaks": [
+            [
+              193.6,
+              195.96
+            ],
+            [
+              108.8,
+              45.99
+            ],
+            [
+              97.6,
+              36.72
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 150,
+          "gt2_tooth_hz": 75.0,
+          "cruise_samples": 1955,
+          "rms_xy_mg": 299.19,
+          "rms_total_mg": 305.83,
+          "dom_freq_hz": 208.9,
+          "dom_amp_mg": 303.78,
+          "top_peaks": [
+            [
+              208.9,
+              303.78
+            ],
+            [
+              104.5,
+              105.13
+            ],
+            [
+              115.7,
+              29.52
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 160,
+          "gt2_tooth_hz": 80.0,
+          "cruise_samples": 1974,
+          "rms_xy_mg": 379.34,
+          "rms_total_mg": 386.81,
+          "dom_freq_hz": 222.9,
+          "dom_amp_mg": 431.22,
+          "top_peaks": [
+            [
+              222.9,
+              431.22
+            ],
+            [
+              111.4,
+              104.52
+            ],
+            [
+              248.4,
+              51.15
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 170,
+          "gt2_tooth_hz": 85.0,
+          "cruise_samples": 1946,
+          "rms_xy_mg": 584.63,
+          "rms_total_mg": 590.19,
+          "dom_freq_hz": 235.1,
+          "dom_amp_mg": 758.34,
+          "top_peaks": [
+            [
+              235.1,
+              758.34
+            ],
+            [
+              117.6,
+              76.21
+            ],
+            [
+              244.8,
+              69.49
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 180,
+          "gt2_tooth_hz": 90.0,
+          "cruise_samples": 1899,
+          "rms_xy_mg": 768.49,
+          "rms_total_mg": 779.13,
+          "dom_freq_hz": 249.9,
+          "dom_amp_mg": 922.32,
+          "top_peaks": [
+            [
+              249.9,
+              922.32
+            ],
+            [
+              125.8,
+              74.65
+            ],
+            [
+              259.8,
+              32.46
+            ]
+          ]
+        }
+      ],
+      "Y": [
+        {
+          "speed_mm_s": 20,
+          "gt2_tooth_hz": 10.0,
+          "cruise_samples": 1571,
+          "rms_xy_mg": 130.09,
+          "rms_total_mg": 149.67,
+          "dom_freq_hz": 42.0,
+          "dom_amp_mg": 23.21,
+          "top_peaks": [
+            [
+              42.0,
+              23.21
+            ],
+            [
+              264.0,
+              20.34
+            ],
+            [
+              28.0,
+              15.18
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 30,
+          "gt2_tooth_hz": 15.0,
+          "cruise_samples": 4744,
+          "rms_xy_mg": 102.13,
+          "rms_total_mg": 108.82,
+          "dom_freq_hz": 41.7,
+          "dom_amp_mg": 88.58,
+          "top_peaks": [
+            [
+              41.7,
+              88.58
+            ],
+            [
+              250.4,
+              22.44
+            ],
+            [
+              166.9,
+              17.65
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 40,
+          "gt2_tooth_hz": 20.0,
+          "cruise_samples": 3440,
+          "rms_xy_mg": 91.75,
+          "rms_total_mg": 103.03,
+          "dom_freq_hz": 55.6,
+          "dom_amp_mg": 52.96,
+          "top_peaks": [
+            [
+              55.6,
+              52.96
+            ],
+            [
+              172.3,
+              18.6
+            ],
+            [
+              221.5,
+              17.14
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 45,
+          "gt2_tooth_hz": 22.5,
+          "cruise_samples": 3036,
+          "rms_xy_mg": 99.24,
+          "rms_total_mg": 108.15,
+          "dom_freq_hz": 61.8,
+          "dom_amp_mg": 48.74,
+          "top_peaks": [
+            [
+              61.8,
+              48.74
+            ],
+            [
+              124.7,
+              28.53
+            ],
+            [
+              93.7,
+              15.65
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 50,
+          "gt2_tooth_hz": 25.0,
+          "cruise_samples": 2699,
+          "rms_xy_mg": 106.0,
+          "rms_total_mg": 115.13,
+          "dom_freq_hz": 69.8,
+          "dom_amp_mg": 55.31,
+          "top_peaks": [
+            [
+              69.8,
+              55.31
+            ],
+            [
+              173.4,
+              30.1
+            ],
+            [
+              138.5,
+              27.5
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 55,
+          "gt2_tooth_hz": 27.5,
+          "cruise_samples": 2396,
+          "rms_xy_mg": 114.56,
+          "rms_total_mg": 124.89,
+          "dom_freq_hz": 77.0,
+          "dom_amp_mg": 46.25,
+          "top_peaks": [
+            [
+              77.0,
+              46.25
+            ],
+            [
+              43.0,
+              31.35
+            ],
+            [
+              153.9,
+              28.46
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 60,
+          "gt2_tooth_hz": 30.0,
+          "cruise_samples": 2168,
+          "rms_xy_mg": 145.65,
+          "rms_total_mg": 154.78,
+          "dom_freq_hz": 166.7,
+          "dom_amp_mg": 85.18,
+          "top_peaks": [
+            [
+              166.7,
+              85.18
+            ],
+            [
+              42.0,
+              67.21
+            ],
+            [
+              46.4,
+              44.09
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 65,
+          "gt2_tooth_hz": 32.5,
+          "cruise_samples": 2000,
+          "rms_xy_mg": 215.75,
+          "rms_total_mg": 227.28,
+          "dom_freq_hz": 45.3,
+          "dom_amp_mg": 242.67,
+          "top_peaks": [
+            [
+              45.3,
+              242.67
+            ],
+            [
+              178.0,
+              41.98
+            ],
+            [
+              90.5,
+              36.26
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 70,
+          "gt2_tooth_hz": 35.0,
+          "cruise_samples": 1904,
+          "rms_xy_mg": 149.2,
+          "rms_total_mg": 162.3,
+          "dom_freq_hz": 49.0,
+          "dom_amp_mg": 66.03,
+          "top_peaks": [
+            [
+              49.0,
+              66.03
+            ],
+            [
+              191.2,
+              45.92
+            ],
+            [
+              98.1,
+              32.05
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 75,
+          "gt2_tooth_hz": 37.5,
+          "cruise_samples": 1880,
+          "rms_xy_mg": 185.29,
+          "rms_total_mg": 199.08,
+          "dom_freq_hz": 206.5,
+          "dom_amp_mg": 99.81,
+          "top_peaks": [
+            [
+              206.5,
+              99.81
+            ],
+            [
+              51.6,
+              70.18
+            ],
+            [
+              153.2,
+              45.22
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 80,
+          "gt2_tooth_hz": 40.0,
+          "cruise_samples": 1956,
+          "rms_xy_mg": 212.58,
+          "rms_total_mg": 228.56,
+          "dom_freq_hz": 221.6,
+          "dom_amp_mg": 120.77,
+          "top_peaks": [
+            [
+              221.6,
+              120.77
+            ],
+            [
+              167.0,
+              111.17
+            ],
+            [
+              110.8,
+              46.72
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 85,
+          "gt2_tooth_hz": 42.5,
+          "cruise_samples": 1919,
+          "rms_xy_mg": 468.74,
+          "rms_total_mg": 505.14,
+          "dom_freq_hz": 235.7,
+          "dom_amp_mg": 149.51,
+          "top_peaks": [
+            [
+              235.7,
+              149.51
+            ],
+            [
+              176.7,
+              78.81
+            ],
+            [
+              117.8,
+              53.36
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 90,
+          "gt2_tooth_hz": 45.0,
+          "cruise_samples": 1910,
+          "rms_xy_mg": 264.91,
+          "rms_total_mg": 281.52,
+          "dom_freq_hz": 249.2,
+          "dom_amp_mg": 173.44,
+          "top_peaks": [
+            [
+              249.2,
+              173.44
+            ],
+            [
+              186.9,
+              95.01
+            ],
+            [
+              124.6,
+              71.86
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 95,
+          "gt2_tooth_hz": 47.5,
+          "cruise_samples": 1918,
+          "rms_xy_mg": 292.54,
+          "rms_total_mg": 306.02,
+          "dom_freq_hz": 263.6,
+          "dom_amp_mg": 207.8,
+          "top_peaks": [
+            [
+              263.6,
+              207.8
+            ],
+            [
+              198.1,
+              172.01
+            ],
+            [
+              132.6,
+              71.66
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 100,
+          "gt2_tooth_hz": 50.0,
+          "cruise_samples": 1917,
+          "rms_xy_mg": 304.35,
+          "rms_total_mg": 318.03,
+          "dom_freq_hz": 208.0,
+          "dom_amp_mg": 270.16,
+          "top_peaks": [
+            [
+              208.0,
+              270.16
+            ],
+            [
+              278.4,
+              89.26
+            ],
+            [
+              139.2,
+              84.89
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 105,
+          "gt2_tooth_hz": 52.5,
+          "cruise_samples": 1910,
+          "rms_xy_mg": 273.38,
+          "rms_total_mg": 290.1,
+          "dom_freq_hz": 216.4,
+          "dom_amp_mg": 151.42,
+          "top_peaks": [
+            [
+              216.4,
+              151.42
+            ],
+            [
+              147.5,
+              71.58
+            ],
+            [
+              221.3,
+              61.75
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 110,
+          "gt2_tooth_hz": 55.0,
+          "cruise_samples": 1959,
+          "rms_xy_mg": 274.55,
+          "rms_total_mg": 291.5,
+          "dom_freq_hz": 229.2,
+          "dom_amp_mg": 174.26,
+          "top_peaks": [
+            [
+              229.2,
+              174.26
+            ],
+            [
+              152.3,
+              150.32
+            ],
+            [
+              75.3,
+              34.89
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 120,
+          "gt2_tooth_hz": 60.0,
+          "cruise_samples": 1930,
+          "rms_xy_mg": 311.2,
+          "rms_total_mg": 344.33,
+          "dom_freq_hz": 249.2,
+          "dom_amp_mg": 174.67,
+          "top_peaks": [
+            [
+              249.2,
+              174.67
+            ],
+            [
+              165.0,
+              146.18
+            ],
+            [
+              84.1,
+              28.93
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 130,
+          "gt2_tooth_hz": 65.0,
+          "cruise_samples": 1934,
+          "rms_xy_mg": 336.76,
+          "rms_total_mg": 360.67,
+          "dom_freq_hz": 270.4,
+          "dom_amp_mg": 215.65,
+          "top_peaks": [
+            [
+              270.4,
+              215.65
+            ],
+            [
+              178.1,
+              101.29
+            ],
+            [
+              182.9,
+              63.98
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 140,
+          "gt2_tooth_hz": 70.0,
+          "cruise_samples": 1939,
+          "rms_xy_mg": 404.41,
+          "rms_total_mg": 422.88,
+          "dom_freq_hz": 191.6,
+          "dom_amp_mg": 272.33,
+          "top_peaks": [
+            [
+              191.6,
+              272.33
+            ],
+            [
+              196.5,
+              125.71
+            ],
+            [
+              289.9,
+              69.17
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 150,
+          "gt2_tooth_hz": 75.0,
+          "cruise_samples": 1924,
+          "rms_xy_mg": 534.77,
+          "rms_total_mg": 552.09,
+          "dom_freq_hz": 208.9,
+          "dom_amp_mg": 555.31,
+          "top_peaks": [
+            [
+              208.9,
+              555.31
+            ],
+            [
+              200.7,
+              40.11
+            ],
+            [
+              217.0,
+              39.64
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 160,
+          "gt2_tooth_hz": 80.0,
+          "cruise_samples": 1943,
+          "rms_xy_mg": 421.89,
+          "rms_total_mg": 446.09,
+          "dom_freq_hz": 222.4,
+          "dom_amp_mg": 336.65,
+          "top_peaks": [
+            [
+              222.4,
+              336.65
+            ],
+            [
+              212.7,
+              46.74
+            ],
+            [
+              111.2,
+              35.3
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 170,
+          "gt2_tooth_hz": 85.0,
+          "cruise_samples": 1937,
+          "rms_xy_mg": 490.4,
+          "rms_total_mg": 526.8,
+          "dom_freq_hz": 236.6,
+          "dom_amp_mg": 337.58,
+          "top_peaks": [
+            [
+              236.6,
+              337.58
+            ],
+            [
+              118.3,
+              41.9
+            ],
+            [
+              207.5,
+              41.27
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 180,
+          "gt2_tooth_hz": 90.0,
+          "cruise_samples": 1934,
+          "rms_xy_mg": 464.03,
+          "rms_total_mg": 500.54,
+          "dom_freq_hz": 249.9,
+          "dom_amp_mg": 394.74,
+          "top_peaks": [
+            [
+              249.9,
+              394.74
+            ],
+            [
+              125.0,
+              57.7
+            ],
+            [
+              259.7,
+              50.06
+            ]
+          ]
+        }
+      ],
+      "DIAG": [
+        {
+          "speed_mm_s": 20,
+          "gt2_tooth_hz": 10.0,
+          "cruise_samples": 7370,
+          "rms_xy_mg": 73.07,
+          "rms_total_mg": 80.23,
+          "dom_freq_hz": 39.1,
+          "dom_amp_mg": 33.31,
+          "top_peaks": [
+            [
+              39.1,
+              33.31
+            ],
+            [
+              78.7,
+              19.92
+            ],
+            [
+              235.3,
+              17.83
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 30,
+          "gt2_tooth_hz": 15.0,
+          "cruise_samples": 4758,
+          "rms_xy_mg": 89.36,
+          "rms_total_mg": 96.1,
+          "dom_freq_hz": 117.9,
+          "dom_amp_mg": 47.43,
+          "top_peaks": [
+            [
+              117.9,
+              47.43
+            ],
+            [
+              58.6,
+              42.36
+            ],
+            [
+              29.6,
+              17.41
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 40,
+          "gt2_tooth_hz": 20.0,
+          "cruise_samples": 3412,
+          "rms_xy_mg": 109.26,
+          "rms_total_mg": 115.47,
+          "dom_freq_hz": 39.5,
+          "dom_amp_mg": 51.58,
+          "top_peaks": [
+            [
+              39.5,
+              51.58
+            ],
+            [
+              44.1,
+              48.65
+            ],
+            [
+              157.9,
+              40.1
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 45,
+          "gt2_tooth_hz": 22.5,
+          "cruise_samples": 3022,
+          "rms_xy_mg": 198.71,
+          "rms_total_mg": 209.1,
+          "dom_freq_hz": 43.6,
+          "dom_amp_mg": 133.69,
+          "top_peaks": [
+            [
+              43.6,
+              133.69
+            ],
+            [
+              176.5,
+              88.58
+            ],
+            [
+              221.2,
+              37.69
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 50,
+          "gt2_tooth_hz": 25.0,
+          "cruise_samples": 1569,
+          "rms_xy_mg": 187.99,
+          "rms_total_mg": 195.0,
+          "dom_freq_hz": 195.5,
+          "dom_amp_mg": 134.19,
+          "top_peaks": [
+            [
+              195.5,
+              134.19
+            ],
+            [
+              49.9,
+              48.79
+            ],
+            [
+              147.6,
+              22.27
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 55,
+          "gt2_tooth_hz": 27.5,
+          "cruise_samples": 2403,
+          "rms_xy_mg": 287.77,
+          "rms_total_mg": 292.52,
+          "dom_freq_hz": 216.8,
+          "dom_amp_mg": 242.72,
+          "top_peaks": [
+            [
+              216.8,
+              242.72
+            ],
+            [
+              108.4,
+              59.53
+            ],
+            [
+              53.5,
+              38.08
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 60,
+          "gt2_tooth_hz": 30.0,
+          "cruise_samples": 2164,
+          "rms_xy_mg": 245.33,
+          "rms_total_mg": 249.76,
+          "dom_freq_hz": 233.7,
+          "dom_amp_mg": 111.29,
+          "top_peaks": [
+            [
+              233.7,
+              111.29
+            ],
+            [
+              59.1,
+              58.12
+            ],
+            [
+              116.8,
+              51.23
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 65,
+          "gt2_tooth_hz": 32.5,
+          "cruise_samples": 1962,
+          "rms_xy_mg": 382.01,
+          "rms_total_mg": 386.25,
+          "dom_freq_hz": 127.6,
+          "dom_amp_mg": 64.93,
+          "top_peaks": [
+            [
+              127.6,
+              64.93
+            ],
+            [
+              63.8,
+              44.3
+            ],
+            [
+              255.1,
+              41.11
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 70,
+          "gt2_tooth_hz": 35.0,
+          "cruise_samples": 1932,
+          "rms_xy_mg": 182.56,
+          "rms_total_mg": 191.7,
+          "dom_freq_hz": 138.8,
+          "dom_amp_mg": 61.28,
+          "top_peaks": [
+            [
+              138.8,
+              61.28
+            ],
+            [
+              203.4,
+              61.11
+            ],
+            [
+              69.4,
+              51.96
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 75,
+          "gt2_tooth_hz": 37.5,
+          "cruise_samples": 1945,
+          "rms_xy_mg": 163.66,
+          "rms_total_mg": 170.25,
+          "dom_freq_hz": 221.0,
+          "dom_amp_mg": 102.85,
+          "top_peaks": [
+            [
+              221.0,
+              102.85
+            ],
+            [
+              146.8,
+              69.37
+            ],
+            [
+              74.2,
+              44.97
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 80,
+          "gt2_tooth_hz": 40.0,
+          "cruise_samples": 1940,
+          "rms_xy_mg": 172.39,
+          "rms_total_mg": 180.92,
+          "dom_freq_hz": 234.0,
+          "dom_amp_mg": 63.95,
+          "top_peaks": [
+            [
+              234.0,
+              63.95
+            ],
+            [
+              155.5,
+              55.78
+            ],
+            [
+              78.5,
+              29.02
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 85,
+          "gt2_tooth_hz": 42.5,
+          "cruise_samples": 1928,
+          "rms_xy_mg": 268.49,
+          "rms_total_mg": 283.99,
+          "dom_freq_hz": 165.5,
+          "dom_amp_mg": 93.66,
+          "top_peaks": [
+            [
+              165.5,
+              93.66
+            ],
+            [
+              249.9,
+              48.24
+            ],
+            [
+              332.6,
+              26.21
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 90,
+          "gt2_tooth_hz": 45.0,
+          "cruise_samples": 1935,
+          "rms_xy_mg": 219.74,
+          "rms_total_mg": 235.58,
+          "dom_freq_hz": 176.2,
+          "dom_amp_mg": 102.23,
+          "top_peaks": [
+            [
+              176.2,
+              102.23
+            ],
+            [
+              181.1,
+              20.61
+            ],
+            [
+              265.2,
+              18.8
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 95,
+          "gt2_tooth_hz": 47.5,
+          "cruise_samples": 1926,
+          "rms_xy_mg": 221.0,
+          "rms_total_mg": 230.56,
+          "dom_freq_hz": 185.1,
+          "dom_amp_mg": 107.86,
+          "top_peaks": [
+            [
+              185.1,
+              107.86
+            ],
+            [
+              191.6,
+              46.94
+            ],
+            [
+              180.3,
+              29.98
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 100,
+          "gt2_tooth_hz": 50.0,
+          "cruise_samples": 1922,
+          "rms_xy_mg": 259.18,
+          "rms_total_mg": 269.23,
+          "dom_freq_hz": 193.2,
+          "dom_amp_mg": 165.02,
+          "top_peaks": [
+            [
+              193.2,
+              165.02
+            ],
+            [
+              198.1,
+              94.48
+            ],
+            [
+              202.9,
+              58.14
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 105,
+          "gt2_tooth_hz": 52.5,
+          "cruise_samples": 1954,
+          "rms_xy_mg": 323.2,
+          "rms_total_mg": 330.76,
+          "dom_freq_hz": 204.9,
+          "dom_amp_mg": 272.94,
+          "top_peaks": [
+            [
+              204.9,
+              272.94
+            ],
+            [
+              214.5,
+              56.88
+            ],
+            [
+              209.7,
+              41.99
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 110,
+          "gt2_tooth_hz": 55.0,
+          "cruise_samples": 1959,
+          "rms_xy_mg": 372.63,
+          "rms_total_mg": 381.07,
+          "dom_freq_hz": 216.2,
+          "dom_amp_mg": 372.24,
+          "top_peaks": [
+            [
+              216.2,
+              372.24
+            ],
+            [
+              107.3,
+              83.78
+            ],
+            [
+              224.2,
+              32.46
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 120,
+          "gt2_tooth_hz": 60.0,
+          "cruise_samples": 1981,
+          "rms_xy_mg": 342.71,
+          "rms_total_mg": 350.94,
+          "dom_freq_hz": 236.0,
+          "dom_amp_mg": 174.28,
+          "top_peaks": [
+            [
+              236.0,
+              174.28
+            ],
+            [
+              117.2,
+              84.39
+            ],
+            [
+              42.8,
+              39.51
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 130,
+          "gt2_tooth_hz": 65.0,
+          "cruise_samples": 1979,
+          "rms_xy_mg": 450.52,
+          "rms_total_mg": 460.1,
+          "dom_freq_hz": 128.4,
+          "dom_amp_mg": 93.99,
+          "top_peaks": [
+            [
+              128.4,
+              93.99
+            ],
+            [
+              46.0,
+              45.94
+            ],
+            [
+              255.2,
+              31.6
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 140,
+          "gt2_tooth_hz": 70.0,
+          "cruise_samples": 1963,
+          "rms_xy_mg": 240.56,
+          "rms_total_mg": 261.54,
+          "dom_freq_hz": 137.4,
+          "dom_amp_mg": 98.85,
+          "top_peaks": [
+            [
+              137.4,
+              98.85
+            ],
+            [
+              274.8,
+              42.85
+            ],
+            [
+              153.4,
+              29.62
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 150,
+          "gt2_tooth_hz": 75.0,
+          "cruise_samples": 1962,
+          "rms_xy_mg": 233.83,
+          "rms_total_mg": 255.85,
+          "dom_freq_hz": 147.1,
+          "dom_amp_mg": 89.84,
+          "top_peaks": [
+            [
+              147.1,
+              89.84
+            ],
+            [
+              164.7,
+              40.96
+            ],
+            [
+              105.5,
+              20.57
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 160,
+          "gt2_tooth_hz": 80.0,
+          "cruise_samples": 1959,
+          "rms_xy_mg": 283.88,
+          "rms_total_mg": 311.62,
+          "dom_freq_hz": 156.9,
+          "dom_amp_mg": 85.99,
+          "top_peaks": [
+            [
+              156.9,
+              85.99
+            ],
+            [
+              176.1,
+              51.87
+            ],
+            [
+              313.8,
+              30.31
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 170,
+          "gt2_tooth_hz": 85.0,
+          "cruise_samples": 1965,
+          "rms_xy_mg": 350.78,
+          "rms_total_mg": 386.75,
+          "dom_freq_hz": 167.1,
+          "dom_amp_mg": 147.91,
+          "top_peaks": [
+            [
+              167.1,
+              147.91
+            ],
+            [
+              186.2,
+              68.62
+            ],
+            [
+              213.3,
+              43.64
+            ]
+          ]
+        },
+        {
+          "speed_mm_s": 180,
+          "gt2_tooth_hz": 90.0,
+          "cruise_samples": 1974,
+          "rms_xy_mg": 369.85,
+          "rms_total_mg": 409.98,
+          "dom_freq_hz": 176.4,
+          "dom_amp_mg": 165.75,
+          "top_peaks": [
+            [
+              176.4,
+              165.75
+            ],
+            [
+              198.6,
+              109.26
+            ],
+            [
+              170.0,
+              35.66
+            ]
+          ]
+        }
+      ]
+    },
+    "combined": [
+      {
+        "speed_mm_s": 20,
+        "mean_xy_mg": 106.86,
+        "max_xy_mg": 130.09,
+        "per_axis_xy_mg": {
+          "X": 117.43,
+          "Y": 130.09,
+          "DIAG": 73.07
+        }
+      },
+      {
+        "speed_mm_s": 30,
+        "mean_xy_mg": 99.16,
+        "max_xy_mg": 106.0,
+        "per_axis_xy_mg": {
+          "X": 106.0,
+          "Y": 102.13,
+          "DIAG": 89.36
+        }
+      },
+      {
+        "speed_mm_s": 40,
+        "mean_xy_mg": 112.28,
+        "max_xy_mg": 135.82,
+        "per_axis_xy_mg": {
+          "X": 135.82,
+          "Y": 91.75,
+          "DIAG": 109.26
+        }
+      },
+      {
+        "speed_mm_s": 45,
+        "mean_xy_mg": 138.52,
+        "max_xy_mg": 198.71,
+        "per_axis_xy_mg": {
+          "X": 117.6,
+          "Y": 99.24,
+          "DIAG": 198.71
+        }
+      },
+      {
+        "speed_mm_s": 50,
+        "mean_xy_mg": 133.91,
+        "max_xy_mg": 187.99,
+        "per_axis_xy_mg": {
+          "X": 107.73,
+          "Y": 106.0,
+          "DIAG": 187.99
+        }
+      },
+      {
+        "speed_mm_s": 55,
+        "mean_xy_mg": 173.55,
+        "max_xy_mg": 287.77,
+        "per_axis_xy_mg": {
+          "X": 118.31,
+          "Y": 114.56,
+          "DIAG": 287.77
+        }
+      },
+      {
+        "speed_mm_s": 60,
+        "mean_xy_mg": 183.42,
+        "max_xy_mg": 245.33,
+        "per_axis_xy_mg": {
+          "X": 159.29,
+          "Y": 145.65,
+          "DIAG": 245.33
+        }
+      },
+      {
+        "speed_mm_s": 65,
+        "mean_xy_mg": 274.06,
+        "max_xy_mg": 382.01,
+        "per_axis_xy_mg": {
+          "X": 224.42,
+          "Y": 215.75,
+          "DIAG": 382.01
+        }
+      },
+      {
+        "speed_mm_s": 70,
+        "mean_xy_mg": 194.14,
+        "max_xy_mg": 250.66,
+        "per_axis_xy_mg": {
+          "X": 250.66,
+          "Y": 149.2,
+          "DIAG": 182.56
+        }
+      },
+      {
+        "speed_mm_s": 75,
+        "mean_xy_mg": 270.76,
+        "max_xy_mg": 463.33,
+        "per_axis_xy_mg": {
+          "X": 463.33,
+          "Y": 185.29,
+          "DIAG": 163.66
+        }
+      },
+      {
+        "speed_mm_s": 80,
+        "mean_xy_mg": 258.8,
+        "max_xy_mg": 391.44,
+        "per_axis_xy_mg": {
+          "X": 391.44,
+          "Y": 212.58,
+          "DIAG": 172.39
+        }
+      },
+      {
+        "speed_mm_s": 85,
+        "mean_xy_mg": 380.68,
+        "max_xy_mg": 468.74,
+        "per_axis_xy_mg": {
+          "X": 404.81,
+          "Y": 468.74,
+          "DIAG": 268.49
+        }
+      },
+      {
+        "speed_mm_s": 90,
+        "mean_xy_mg": 337.56,
+        "max_xy_mg": 528.02,
+        "per_axis_xy_mg": {
+          "X": 528.02,
+          "Y": 264.91,
+          "DIAG": 219.74
+        }
+      },
+      {
+        "speed_mm_s": 95,
+        "mean_xy_mg": 302.3,
+        "max_xy_mg": 393.37,
+        "per_axis_xy_mg": {
+          "X": 393.37,
+          "Y": 292.54,
+          "DIAG": 221.0
+        }
+      },
+      {
+        "speed_mm_s": 100,
+        "mean_xy_mg": 287.86,
+        "max_xy_mg": 304.35,
+        "per_axis_xy_mg": {
+          "X": 300.05,
+          "Y": 304.35,
+          "DIAG": 259.18
+        }
+      },
+      {
+        "speed_mm_s": 105,
+        "mean_xy_mg": 275.09,
+        "max_xy_mg": 323.2,
+        "per_axis_xy_mg": {
+          "X": 228.68,
+          "Y": 273.38,
+          "DIAG": 323.2
+        }
+      },
+      {
+        "speed_mm_s": 110,
+        "mean_xy_mg": 281.22,
+        "max_xy_mg": 372.63,
+        "per_axis_xy_mg": {
+          "X": 196.49,
+          "Y": 274.55,
+          "DIAG": 372.63
+        }
+      },
+      {
+        "speed_mm_s": 120,
+        "mean_xy_mg": 303.93,
+        "max_xy_mg": 342.71,
+        "per_axis_xy_mg": {
+          "X": 257.89,
+          "Y": 311.2,
+          "DIAG": 342.71
+        }
+      },
+      {
+        "speed_mm_s": 130,
+        "mean_xy_mg": 340.37,
+        "max_xy_mg": 450.52,
+        "per_axis_xy_mg": {
+          "X": 233.82,
+          "Y": 336.76,
+          "DIAG": 450.52
+        }
+      },
+      {
+        "speed_mm_s": 140,
+        "mean_xy_mg": 296.35,
+        "max_xy_mg": 404.41,
+        "per_axis_xy_mg": {
+          "X": 244.08,
+          "Y": 404.41,
+          "DIAG": 240.56
+        }
+      },
+      {
+        "speed_mm_s": 150,
+        "mean_xy_mg": 355.93,
+        "max_xy_mg": 534.77,
+        "per_axis_xy_mg": {
+          "X": 299.19,
+          "Y": 534.77,
+          "DIAG": 233.83
+        }
+      },
+      {
+        "speed_mm_s": 160,
+        "mean_xy_mg": 361.7,
+        "max_xy_mg": 421.89,
+        "per_axis_xy_mg": {
+          "X": 379.34,
+          "Y": 421.89,
+          "DIAG": 283.88
+        }
+      },
+      {
+        "speed_mm_s": 170,
+        "mean_xy_mg": 475.27,
+        "max_xy_mg": 584.63,
+        "per_axis_xy_mg": {
+          "X": 584.63,
+          "Y": 490.4,
+          "DIAG": 350.78
+        }
+      },
+      {
+        "speed_mm_s": 180,
+        "mean_xy_mg": 534.12,
+        "max_xy_mg": 768.49,
+        "per_axis_xy_mg": {
+          "X": 768.49,
+          "Y": 464.03,
+          "DIAG": 369.85
+        }
+      }
+    ]
+  },
+  "suite3_step_response": [
+    {
+      "axis": "X",
+      "accel_mm_s2": 2500,
+      "shaper": "ON",
+      "peak_g": 1.058,
+      "post_stop_ring_rms_mg": 60.75,
+      "settle_time_ms": 20.4,
+      "ring_freq_hz": 66.6,
+      "ring_amp_mg": 11.97
+    },
+    {
+      "axis": "X",
+      "accel_mm_s2": 4500,
+      "shaper": "ON",
+      "peak_g": 1.193,
+      "post_stop_ring_rms_mg": 52.75,
+      "settle_time_ms": 15.6,
+      "ring_freq_hz": 66.6,
+      "ring_amp_mg": 17.6
+    },
+    {
+      "axis": "X",
+      "accel_mm_s2": 6500,
+      "shaper": "ON",
+      "peak_g": 1.312,
+      "post_stop_ring_rms_mg": 42.44,
+      "settle_time_ms": 9.9,
+      "ring_freq_hz": 66.6,
+      "ring_amp_mg": 20.78
+    },
+    {
+      "axis": "X",
+      "accel_mm_s2": 8500,
+      "shaper": "ON",
+      "peak_g": 1.406,
+      "post_stop_ring_rms_mg": 42.04,
+      "settle_time_ms": 23.0,
+      "ring_freq_hz": 66.5,
+      "ring_amp_mg": 22.41
+    },
+    {
+      "axis": "X",
+      "accel_mm_s2": 10000,
+      "shaper": "ON",
+      "peak_g": 1.368,
+      "post_stop_ring_rms_mg": 42.14,
+      "settle_time_ms": 22.6,
+      "ring_freq_hz": 66.6,
+      "ring_amp_mg": 26.64
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 2500,
+      "shaper": "ON",
+      "peak_g": 1.369,
+      "post_stop_ring_rms_mg": 92.4,
+      "settle_time_ms": 30.0,
+      "ring_freq_hz": 33.3,
+      "ring_amp_mg": 13.43
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 4500,
+      "shaper": "ON",
+      "peak_g": 1.63,
+      "post_stop_ring_rms_mg": 45.19,
+      "settle_time_ms": 12.8,
+      "ring_freq_hz": 33.4,
+      "ring_amp_mg": 16.67
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 6500,
+      "shaper": "ON",
+      "peak_g": 1.713,
+      "post_stop_ring_rms_mg": 62.92,
+      "settle_time_ms": 15.9,
+      "ring_freq_hz": 33.2,
+      "ring_amp_mg": 12.61
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 8500,
+      "shaper": "ON",
+      "peak_g": 1.791,
+      "post_stop_ring_rms_mg": 46.38,
+      "settle_time_ms": 16.3,
+      "ring_freq_hz": 33.1,
+      "ring_amp_mg": 24.25
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 10000,
+      "shaper": "ON",
+      "peak_g": 1.987,
+      "post_stop_ring_rms_mg": 56.93,
+      "settle_time_ms": 34.8,
+      "ring_freq_hz": 24.9,
+      "ring_amp_mg": 28.68
+    },
+    {
+      "axis": "DIAG",
+      "accel_mm_s2": 2500,
+      "shaper": "ON",
+      "peak_g": 1.476,
+      "post_stop_ring_rms_mg": 81.06,
+      "settle_time_ms": 24.2,
+      "ring_freq_hz": 41.6,
+      "ring_amp_mg": 35.77
+    },
+    {
+      "axis": "DIAG",
+      "accel_mm_s2": 4500,
+      "shaper": "ON",
+      "peak_g": 1.376,
+      "post_stop_ring_rms_mg": 60.39,
+      "settle_time_ms": 19.1,
+      "ring_freq_hz": 66.7,
+      "ring_amp_mg": 14.64
+    },
+    {
+      "axis": "DIAG",
+      "accel_mm_s2": 6500,
+      "shaper": "ON",
+      "peak_g": 1.38,
+      "post_stop_ring_rms_mg": 60.98,
+      "settle_time_ms": 31.9,
+      "ring_freq_hz": 41.5,
+      "ring_amp_mg": 36.91
+    },
+    {
+      "axis": "DIAG",
+      "accel_mm_s2": 8500,
+      "shaper": "ON",
+      "peak_g": 1.629,
+      "post_stop_ring_rms_mg": 63.54,
+      "settle_time_ms": 37.0,
+      "ring_freq_hz": 41.6,
+      "ring_amp_mg": 27.6
+    },
+    {
+      "axis": "DIAG",
+      "accel_mm_s2": 10000,
+      "shaper": "ON",
+      "peak_g": 1.514,
+      "post_stop_ring_rms_mg": 60.24,
+      "settle_time_ms": 37.3,
+      "ring_freq_hz": 49.6,
+      "ring_amp_mg": 36.68
+    },
+    {
+      "axis": "X",
+      "accel_mm_s2": 6500,
+      "shaper": "OFF",
+      "peak_g": 1.344,
+      "post_stop_ring_rms_mg": 69.49,
+      "settle_time_ms": 47.8,
+      "ring_freq_hz": 41.6,
+      "ring_amp_mg": 63.86
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 6500,
+      "shaper": "OFF",
+      "peak_g": 1.955,
+      "post_stop_ring_rms_mg": 92.37,
+      "settle_time_ms": 114.5,
+      "ring_freq_hz": 41.6,
+      "ring_amp_mg": 63.66
+    }
+  ],
+  "suite4_corner_zigzag": [
+    {
+      "pattern": "square_40mm",
+      "scv": 3,
+      "accel": 5000,
+      "duration_s": 3.198,
+      "rms_xy_mg": 326.68,
+      "p95_xy_mg": 596.28,
+      "rms_z_mg": 120.66,
+      "dom_freq_hz": 249.8,
+      "dom_amp_mg": 117.05
+    },
+    {
+      "pattern": "square_40mm",
+      "scv": 5,
+      "accel": 5000,
+      "duration_s": 3.205,
+      "rms_xy_mg": 326.08,
+      "p95_xy_mg": 603.95,
+      "rms_z_mg": 120.71,
+      "dom_freq_hz": 248.4,
+      "dom_amp_mg": 106.27
+    },
+    {
+      "pattern": "square_40mm",
+      "scv": 7,
+      "accel": 5000,
+      "duration_s": 3.201,
+      "rms_xy_mg": 323.52,
+      "p95_xy_mg": 606.54,
+      "rms_z_mg": 122.35,
+      "dom_freq_hz": 249.9,
+      "dom_amp_mg": 100.76
+    },
+    {
+      "pattern": "square_40mm",
+      "scv": 9,
+      "accel": 5000,
+      "duration_s": 3.187,
+      "rms_xy_mg": 327.01,
+      "p95_xy_mg": 614.95,
+      "rms_z_mg": 124.53,
+      "dom_freq_hz": 248.8,
+      "dom_amp_mg": 92.09
+    },
+    {
+      "pattern": "square_40mm",
+      "scv": 12,
+      "accel": 5000,
+      "duration_s": 3.184,
+      "rms_xy_mg": 324.9,
+      "p95_xy_mg": 611.76,
+      "rms_z_mg": 122.55,
+      "dom_freq_hz": 249.3,
+      "dom_amp_mg": 113.33
+    },
+    {
+      "pattern": "zigzag_2p5mm",
+      "scv": 3,
+      "accel": 6000,
+      "duration_s": 1.372,
+      "rms_xy_mg": 447.66,
+      "p95_xy_mg": 787.81,
+      "rms_z_mg": 68.37,
+      "dom_freq_hz": 24.8,
+      "dom_amp_mg": 455.23
+    },
+    {
+      "pattern": "zigzag_2p5mm",
+      "scv": 5,
+      "accel": 6000,
+      "duration_s": 1.366,
+      "rms_xy_mg": 461.31,
+      "p95_xy_mg": 816.51,
+      "rms_z_mg": 72.5,
+      "dom_freq_hz": 24.9,
+      "dom_amp_mg": 457.11
+    },
+    {
+      "pattern": "zigzag_2p5mm",
+      "scv": 8,
+      "accel": 6000,
+      "duration_s": 1.371,
+      "rms_xy_mg": 451.65,
+      "p95_xy_mg": 810.75,
+      "rms_z_mg": 74.79,
+      "dom_freq_hz": 25.5,
+      "dom_amp_mg": 440.59
+    },
+    {
+      "pattern": "zigzag_2p5mm",
+      "scv": 12,
+      "accel": 6000,
+      "duration_s": 1.262,
+      "rms_xy_mg": 459.66,
+      "p95_xy_mg": 805.45,
+      "rms_z_mg": 72.93,
+      "dom_freq_hz": 26.1,
+      "dom_amp_mg": 391.13
+    }
+  ],
+  "suite5_spatial_stiffness": [
+    {
+      "axis": "X",
+      "accel_mm_s2": 6500,
+      "peak_g": 1.323,
+      "post_stop_ring_rms_mg": 49.13,
+      "settle_time_ms": 18.2,
+      "ring_freq_hz": 25.0,
+      "ring_amp_mg": 16.06,
+      "zone": "FL"
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 6500,
+      "peak_g": 1.315,
+      "post_stop_ring_rms_mg": 64.95,
+      "settle_time_ms": 214.7,
+      "ring_freq_hz": 33.3,
+      "ring_amp_mg": 11.8,
+      "zone": "FL"
+    },
+    {
+      "axis": "X",
+      "accel_mm_s2": 6500,
+      "peak_g": 1.466,
+      "post_stop_ring_rms_mg": 76.42,
+      "settle_time_ms": 17.9,
+      "ring_freq_hz": 25.0,
+      "ring_amp_mg": 20.0,
+      "zone": "FR"
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 6500,
+      "peak_g": 2.158,
+      "post_stop_ring_rms_mg": 52.91,
+      "settle_time_ms": 12.4,
+      "ring_freq_hz": 33.3,
+      "ring_amp_mg": 15.58,
+      "zone": "FR"
+    },
+    {
+      "axis": "X",
+      "accel_mm_s2": 6500,
+      "peak_g": 1.414,
+      "post_stop_ring_rms_mg": 59.21,
+      "settle_time_ms": 16.3,
+      "ring_freq_hz": 25.0,
+      "ring_amp_mg": 16.56,
+      "zone": "CENTER"
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 6500,
+      "peak_g": 1.768,
+      "post_stop_ring_rms_mg": 68.69,
+      "settle_time_ms": 15.6,
+      "ring_freq_hz": 33.3,
+      "ring_amp_mg": 20.14,
+      "zone": "CENTER"
+    },
+    {
+      "axis": "X",
+      "accel_mm_s2": 6500,
+      "peak_g": 1.497,
+      "post_stop_ring_rms_mg": 66.1,
+      "settle_time_ms": 15.6,
+      "ring_freq_hz": 25.6,
+      "ring_amp_mg": 12.1,
+      "zone": "RL"
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 6500,
+      "peak_g": 1.2,
+      "post_stop_ring_rms_mg": 58.36,
+      "settle_time_ms": 14.0,
+      "ring_freq_hz": 33.3,
+      "ring_amp_mg": 17.64,
+      "zone": "RL"
+    },
+    {
+      "axis": "X",
+      "accel_mm_s2": 6500,
+      "peak_g": 1.277,
+      "post_stop_ring_rms_mg": 57.8,
+      "settle_time_ms": 17.9,
+      "ring_freq_hz": 75.0,
+      "ring_amp_mg": 21.37,
+      "zone": "RR"
+    },
+    {
+      "axis": "Y",
+      "accel_mm_s2": 6500,
+      "peak_g": 1.596,
+      "post_stop_ring_rms_mg": 47.35,
+      "settle_time_ms": 14.4,
+      "ring_freq_hz": 33.2,
+      "ring_amp_mg": 14.73,
+      "zone": "RR"
+    }
+  ],
+  "suite6_tmc_friction": {
+    "drv_health": {
+      "stepper_x": {
+        "GCONF": "",
+        "DRV_STATUS": "",
+        "PWM_SCALE": "",
+        "TSTEP": ""
+      },
+      "stepper_y": {
+        "GCONF": "",
+        "DRV_STATUS": "",
+        "PWM_SCALE": "",
+        "TSTEP": ""
+      },
+      "stepper_z": {
+        "GCONF": "",
+        "DRV_STATUS": "",
+        "PWM_SCALE": "",
+        "TSTEP": ""
+      },
+      "extruder": {
+        "GCONF": "",
+        "DRV_STATUS": "",
+        "PWM_SCALE": "",
+        "TSTEP": ""
+      }
+    },
+    "sg_sweeps": {
+      "X_fwd": {
+        "samples": 1,
+        "sg_x_min_mean_max": [
+          200,
+          200.0,
+          200
+        ],
+        "sg_x_std": 0.0,
+        "sg_y_min_mean_max": [
+          200,
+          200.0,
+          200
+        ],
+        "sg_y_std": 0.0,
+        "points": [
+          {
+            "t": 0.998,
+            "x": 40.0,
+            "y": 150.0,
+            "v": 0.0,
+            "sg_x": 200,
+            "sg_y": 200
+          }
+        ]
+      },
+      "X_rev": {
+        "samples": 1,
+        "sg_x_min_mean_max": [
+          198,
+          198.0,
+          198
+        ],
+        "sg_x_std": 0.0,
+        "sg_y_min_mean_max": [
+          198,
+          198.0,
+          198
+        ],
+        "sg_y_std": 0.0,
+        "points": [
+          {
+            "t": 1.069,
+            "x": 260.0,
+            "y": 150.0,
+            "v": 0.0,
+            "sg_x": 198,
+            "sg_y": 198
+          }
+        ]
+      },
+      "Y_fwd": {
+        "samples": 1,
+        "sg_x_min_mean_max": [
+          200,
+          200.0,
+          200
+        ],
+        "sg_x_std": 0.0,
+        "sg_y_min_mean_max": [
+          214,
+          214.0,
+          214
+        ],
+        "sg_y_std": 0.0,
+        "points": [
+          {
+            "t": 0.976,
+            "x": 150.0,
+            "y": 40.0,
+            "v": 0.0,
+            "sg_x": 200,
+            "sg_y": 214
+          }
+        ]
+      },
+      "Y_rev": {
+        "samples": 1,
+        "sg_x_min_mean_max": [
+          214,
+          214.0,
+          214
+        ],
+        "sg_x_std": 0.0,
+        "sg_y_min_mean_max": [
+          200,
+          200.0,
+          200
+        ],
+        "sg_y_std": 0.0,
+        "points": [
+          {
+            "t": 0.984,
+            "x": 150.0,
+            "y": 260.0,
+            "v": 0.0,
+            "sg_x": 214,
+            "sg_y": 200
+          }
+        ]
+      }
+    },
+    "restored_gconf": {
+      "stepper_x": {},
+      "stepper_y": {}
+    }
+  },
+  "suite7_probe_mcu": {
+    "probe_mm": {
+      "maximum": 0.336233,
+      "minimum": 0.258989,
+      "range": 0.077243,
+      "average": 0.283679,
+      "standard_deviation": 0.023028
+    },
+    "probe_range_um": 77.2,
+    "probe_stddev_um": 23.03,
+    "burst_duration_s": 19.53,
+    "sysload_pre": 1.05,
+    "sysload_post": 1.12,
+    "memavail_kb": 116216,
+    "mcu_deltas": {
+      "mcu": {
+        "mcu_awake_post": 0.004,
+        "mcu_task_avg_us": 17.0,
+        "delta_bytes_write": 23101,
+        "delta_retransmit_bytes": 0,
+        "delta_invalid_bytes": 0,
+        "ready_bytes": 46,
+        "stalled_bytes": 0
+      },
+      "mcu nozzle_mcu": {
+        "mcu_awake_post": 0.0,
+        "mcu_task_avg_us": 4.0,
+        "delta_bytes_write": 126,
+        "delta_retransmit_bytes": 0,
+        "delta_invalid_bytes": 0,
+        "ready_bytes": 0,
+        "stalled_bytes": 0
+      },
+      "mcu leveling_mcu": {
+        "mcu_awake_post": 0.0,
+        "mcu_task_avg_us": 3.0,
+        "delta_bytes_write": 78,
+        "delta_retransmit_bytes": 0,
+        "delta_invalid_bytes": 0,
+        "ready_bytes": 0,
+        "stalled_bytes": 0
+      },
+      "mcu rpi": {
+        "mcu_awake_post": 0.001,
+        "mcu_task_avg_us": 11.0,
+        "delta_bytes_write": 78,
+        "delta_retransmit_bytes": 0,
+        "delta_invalid_bytes": 0,
+        "ready_bytes": 0,
+        "stalled_bytes": 0
+      }
+    }
+  },
+  "suite8_thermal": {
+    "bed_80c": {
+      "temp_min_mean_max": [
+        80.01,
+        80.13,
+        80.21
+      ],
+      "temp_pk_pk_c": 0.2,
+      "mean_duty_pct": 7.0,
+      "chamber_c": 26.21,
+      "mcu_temp_c": 48.89
+    },
+    "hotend_heat_215_240": {
+      "start_c": 216.82,
+      "end_c": 242.33,
+      "dead_time_s": 1.89,
+      "t_to_63pct_s": 10.43,
+      "pure_tau_heat_s": 8.54,
+      "t_to_90pct_s": 13.18,
+      "peak_heat_rate_c_per_s": 3.65
+    },
+    "hotend_cool_240_225_fan25": {
+      "start_c": 242.55,
+      "end_c": 225.43,
+      "dead_time_s": 3.97,
+      "t_to_63pct_s": 14.21,
+      "peak_cool_rate_c_per_s": 2.02
+    }
+  }
+}
