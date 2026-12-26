@@ -8,7 +8,8 @@
 	"compatible_printers": [
 		"Creality K1 Max (0.4 nozzle)",
 		"Creality K1 Max (0.4 nozzle) - Copy",
-		"Creality K1 (0.4 nozzle)"
+		"Creality K1 (0.4 nozzle)",
+		"Creality K1 Max (0.4 nozzle) - Tuned"
 	],
 	"enable_pressure_advance": [
 		"1"
@@ -32,7 +33,7 @@
 		"16.5"
 	],
 	"filament_retract_before_wipe": [
-		"100%"
+		"70%"
 	],
 	"filament_retract_when_changing_layer": [
 		"1"
@@ -59,7 +60,7 @@
 		"2.5"
 	],
 	"filament_z_hop": [
-		"0.4"
+		"0.15"
 	],
 	"filament_z_hop_types": [
 		"Slope Lift"
@@ -86,7 +87,7 @@
 		"220"
 	],
 	"overhang_fan_speed": [
-		"40"
+		"70"
 	],
 	"pressure_advance": [
 		"0.04"
@@ -95,7 +96,7 @@
 		"1"
 	],
 	"slow_down_layer_time": [
-		"6"
+		"10"
 	],
 	"slow_down_min_speed": [
 		"25"
