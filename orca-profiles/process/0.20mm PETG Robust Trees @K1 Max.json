@@ -6,6 +6,11 @@
 	"bridge_speed": "30",
 	"brim_type": "outer_only",
 	"brim_width": "5",
+	"compatible_printers": [
+		"Creality K1 Max (0.4 nozzle)",
+		"Creality K1 Max (0.4 nozzle) - Copy",
+		"Creality K1 Max (0.4 nozzle) - Tuned"
+	],
 	"default_acceleration": "4000",
 	"default_jerk": "5",
 	"elefant_foot_compensation": "0.1",
