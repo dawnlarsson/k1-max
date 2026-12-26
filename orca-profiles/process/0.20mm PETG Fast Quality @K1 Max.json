@@ -79,5 +79,7 @@
 	"version": "2.3.2.60",
 	"wall_generator": "arachne",
 	"wall_loops": "3",
-	"wall_sequence": "inner wall/outer wall"
+	"wall_sequence": "inner wall/outer wall",
+	"wipe_inward": "1",
+	"wipe_on_loops": "1"
 }

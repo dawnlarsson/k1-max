@@ -72,13 +72,16 @@
 	"top_surface_line_width": "0.42",
 	"top_surface_pattern": "monotonicline",
 	"top_surface_speed": "50",
-	"travel_acceleration": "5000",
-	"travel_jerk": "6",
+	"travel_acceleration": "8000",
+	"travel_jerk": "8",
+	"travel_speed": "500",
 	"tree_support_branch_diameter": "3",
 	"tree_support_brim_width": "8",
 	"tree_support_wall_count": "2",
 	"version": "2.3.2.60",
 	"wall_generator": "arachne",
 	"wall_loops": "3",
-	"wall_sequence": "inner wall/outer wall"
+	"wall_sequence": "inner wall/outer wall",
+	"wipe_inward": "1",
+	"wipe_on_loops": "1"
 }

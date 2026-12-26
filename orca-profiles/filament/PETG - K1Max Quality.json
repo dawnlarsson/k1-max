@@ -21,7 +21,7 @@
 		"15"
 	],
 	"filament_deretraction_speed": [
-		"40"
+		"35"
 	],
 	"filament_extruder_variant": [
 		"Direct Drive Standard"
@@ -33,16 +33,19 @@
 		"12"
 	],
 	"filament_retract_before_wipe": [
-		"70%"
+		"55%"
+	],
+	"filament_retract_lift_enforce": [
+		"Top and Bottom"
 	],
 	"filament_retract_when_changing_layer": [
 		"1"
 	],
 	"filament_retraction_length": [
-		"0.8"
+		"0.9"
 	],
 	"filament_retraction_speed": [
-		"40"
+		"45"
 	],
 	"filament_settings_id": [
 		"PETG - K1Max Quality"
@@ -63,7 +66,7 @@
 		"0.15"
 	],
 	"filament_z_hop_types": [
-		"Slope Lift"
+		"Spiral Lift"
 	],
 	"from": "User",
 	"hot_plate_temp": [
